@@ -1,3 +1,0 @@
-2026-07-15 20:51:14,886 [INFO] SystemMain: Database tables initialized successfully.
-2026-07-15 20:51:15,209 [INFO] SystemMain: Default Admin user created (username: admin, password: admin123).
-2026-07-15 20:51:15,222 [INFO] SystemMain: Default simulated and webcam camera seeds created.

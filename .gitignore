@@ -1,0 +1,19 @@
+# Node dependencies
+node_modules/
+dist/
+.env
+
+# Python build and cache files
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Databases, local logs, and generated cctv frames
+backend/database.db
+backend/logs/system.log
+backend/screenshots/
+backend/videos/
+.DS_Store
+.vscode/
