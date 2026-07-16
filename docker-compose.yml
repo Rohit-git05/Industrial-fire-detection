@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: safety_backend
+    restart: always
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/database.db:/app/database.db
+      - ./backend/screenshots:/app/screenshots
+      - ./backend/videos:/app/videos
+      - ./backend/logs:/app/logs
+    environment:
+      - SECRET_KEY=INDUSTRIAL_FIRE_AND_SMOKE_DETECTION_SECRET_KEY
+
+  frontend:
+    build: ./frontend
+    container_name: safety_frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
